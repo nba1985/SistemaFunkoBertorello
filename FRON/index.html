@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Funkos Pops</title>
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>Sistema de Funkos Pops</h1>
+    <p>Frontend conectado a API Node.js y SQL Server</p>
+</header>
+
+<main>
+    <section class="panel">
+        <h2>Registrar Funko Pop</h2>
+
+        <form id="formFunko">
+            <input type="text" id="nombre" placeholder="Nombre del Funko">
+
+            <select id="tipo">
+                <option value="">Seleccione tipo</option>
+                <option value="Pop">Pop</option>
+                <option value="Bitty Pop">Bitty Pop</option>
+                <option value="Mega Pop">Mega Pop</option>
+                <option value="Otro">Otro</option>
+            </select>
+
+            <input type="text" id="numero" placeholder="Número del Funko">
+
+            <select id="disponible">
+                <option value="true">Disponible</option>
+                <option value="false">No disponible</option>
+            </select>
+
+            <button type="submit">Guardar Funko</button>
+        </form>
+
+        <p id="mensaje"></p>
+    </section>
+
+    <section class="panel">
+        <h2>Listado de Funkos Pops</h2>
+
+        <div class="acciones">
+            <button id="btnCargar">Recargar Funkos</button>
+            <button id="btnTodos">Mostrar todos</button>
+            <button id="btnDisponibles">Mostrar disponibles</button>
+            <button id="btnNoDisponibles">Mostrar no disponibles</button>
+        </div>
+
+        <div id="listadoFunkos" class="galeria"></div>
+    </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
